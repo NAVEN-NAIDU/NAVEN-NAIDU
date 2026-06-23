@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm NAVEN NAIDU Aspiring Business Analyst with an interest in data analytics, business problem-solving, and technology. Learning Excel, SQL, Power BI, Python, and AI tools through hands-on projects. This GitHub showcases my learning journey and analytical projects.
+
+
 <!--
 **NAVEN-NAIDU/NAVEN-NAIDU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
